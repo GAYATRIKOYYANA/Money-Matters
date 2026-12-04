@@ -1,126 +1,133 @@
-# Money Matters
+# 💰 Money Matters – Personal Finance Management
 
-A responsive React + Vite personal finance dashboard based on the supplied Money Matters assignment screens.
+A responsive personal finance management application built using **React.js, JavaScript, HTML, and CSS**. Money Matters helps users manage their income, expenses, and transactions through a simple and user-friendly dashboard.
 
-## Features
+## Live Link : money-matters-y8ru-pavqh5yqr-gayatri-180c.vercel.app
+## 🚀 Features
 
-- Dashboard summary for credit and debit totals
-- Recent transactions and debit/credit chart
-- Transactions page with All, Debit and Credit filters
-- Create, edit and delete transactions
-- Profile page
-- Login screen and protected application routes
-- API service layer with bearer-token support
-- Demo mode with localStorage persistence
-- Loading, empty and error states
-- Responsive desktop and mobile layout
+- **Dashboard:** View total credit, debit, and account balance.
+- **Transaction Management:** Add, edit, and delete transactions.
+- **Transaction History:** View all financial transactions.
+- **Filters:** Filter transactions by All, Debit, and Credit.
+- **Charts:** Visual representation of income and expenses.
+- **Profile:** View user profile information.
+- **Authentication:** Login page and protected routes.
+- **Responsive Design:** Supports desktop and mobile screens.
+- **API Integration:** API service layer for backend communication.
+- **Demo Mode:** Test application features using sample data.
 
-## Requirements
+## 🛠️ Technologies Used
 
-- Node.js 18 or newer
-- npm
-- GitHub account
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- React Router DOM
+- Chart.js
+- Lucide React
+- REST API
+- Vite
+- Git and GitHub
 
-## Run locally
-
-```bash
-# 1. Extract the ZIP and open the project folder
-cd MoneyMatters
-
-# 2. Install dependencies
-npm install
-
-# 3. Create your local environment file
-# Windows PowerShell:
-Copy-Item .env.example .env
-# macOS/Linux:
-# cp .env.example .env
-
-# 4. Start the development server
-npm run dev
-```
-
-Open the local URL printed by Vite (usually http://localhost:5173).
-
-## Demo login
-
-The project starts in demo mode (`VITE_DEMO_MODE=true`). Enter any non-empty email and password. Transactions are stored in your browser's localStorage, so add/edit/delete actions work without a backend.
-
-## Connect the assignment API
-
-The assignment brief links to a Postman collection but does not include the endpoint paths or request/response schemas in the brief. Do not assume the example route names below are guaranteed to match your API.
-
-1. Open the Money Matters Postman collection linked in your assignment.
-2. Check the exact login, profile, list transactions, create transaction, update transaction and delete transaction requests.
-3. Update `API_ENDPOINTS` in `src/config.js` to match those exact paths.
-4. Update the request body and response parsing in `src/services/api.js` if the collection uses different field names or response shapes.
-5. Set your `.env` file:
-
-```env
-VITE_DEMO_MODE=false
-VITE_API_BASE_URL=https://your-real-api-base-url
-```
-
-6. Restart the Vite server after changing `.env`.
-
-The API service sends `Authorization: Bearer <token>` for authenticated requests. If your API expects a different header or token field, adjust `request()` and `login()` in `src/services/api.js`.
-
-## Project structure
+## 📂 Project Structure
 
 ```text
-MoneyMatters/
+Money-Matters/
+├── public/
+├── src/
+│   ├── components/
+│   │   ├── Header.jsx
+│   │   ├── Sidebar.jsx
+│   │   ├── TransactionModal.jsx
+│   │   └── TransactionTable.jsx
+│   ├── context/
+│   │   └── AppContext.jsx
+│   ├── data/
+│   │   └── demoData.js
+│   ├── pages/
+│   │   ├── Dashboard.jsx
+│   │   ├── Login.jsx
+│   │   ├── Profile.jsx
+│   │   └── Transactions.jsx
+│   ├── services/
+│   │   └── api.js
+│   ├── App.jsx
+│   ├── config.js
+│   ├── main.jsx
+│   └── styles.css
+├── .env.example
+├── .gitignore
 ├── index.html
 ├── package.json
 ├── vite.config.js
-├── .env.example
-├── README.md
-└── src/
-    ├── main.jsx
-    ├── App.jsx
-    ├── config.js
-    ├── styles.css
-    ├── components/
-    │   ├── Header.jsx
-    │   ├── Sidebar.jsx
-    │   ├── TransactionModal.jsx
-    │   └── TransactionTable.jsx
-    ├── context/
-    │   └── AppContext.jsx
-    ├── data/
-    │   └── demoData.js
-    ├── pages/
-    │   ├── Dashboard.jsx
-    │   ├── Login.jsx
-    │   ├── Profile.jsx
-    │   └── Transactions.jsx
-    └── services/
-        └── api.js
+└── README.md
 ```
 
-## Build for production
+## ⚙️ Installation and Setup
+
+### 1. Clone the repository
 
 ```bash
-npm run build
-npm run preview
+git clone https://github.com/GAYATRIKOYYANA/Money-Matters.git
 ```
 
-The production-ready files are generated in `dist/`.
-
-## GitHub submission
+### 2. Navigate to the project directory
 
 ```bash
-git init
-git add .
-git commit -m "Build Money Matters finance dashboard"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/MoneyMatters.git
-git push -u origin main
+cd Money-Matters
 ```
 
-Make the repository public if required by the assignment. Record a Loom walkthrough under 5 minutes showing the dashboard, transaction filters, add/edit/delete flow, profile page, and a brief code overview.
+### 3. Install dependencies
 
-## Notes
+```bash
+npm install
+```
 
-- Demo mode is intended for UI testing only; it is not real authentication.
-- Before final submission, connect and test the exact assignment API endpoints from the supplied Postman collection.
-- Never commit real API secrets, passwords, or private tokens to GitHub.
+### 4. Configure environment variables
+
+Create a `.env` file using `.env.example`.
+
+```env
+VITE_DEMO_MODE=true
+VITE_API_BASE_URL=https://your-api-base-url.example.com
+```
+
+### 5. Start the development server
+
+```bash
+npm run dev
+```
+
+Open the localhost URL displayed in your terminal.
+
+## 🧪 Demo Mode
+
+The application includes demo mode for testing.
+
+- Enter any non-empty email address.
+- Enter any non-empty password.
+- Explore the dashboard and transaction management features.
+
+Demo mode stores transaction information in browser localStorage. It does not provide real backend authentication.
+
+## 🔗 GitHub Repository
+
+[Money Matters – GitHub Repository](https://github.com/GAYATRIKOYYANA/Money-Matters)
+
+## 📌 Future Improvements
+
+- Connect real backend authentication.
+- Integrate the assignment REST APIs.
+- Add advanced transaction search.
+- Add monthly and yearly financial reports.
+- Improve financial analytics and visualizations.
+
+## 👩‍💻 Author
+
+**Gayatri Koyyana**
+
+GitHub: [GAYATRIKOYYANA](https://github.com/GAYATRIKOYYANA)
+
+---
+
+⭐ If you find this project useful, feel free to explore the repository!
